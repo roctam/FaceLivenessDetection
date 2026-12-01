@@ -1,0 +1,7 @@
+torch
+torchvision
+opencv-python==4.12.0.88
+numpy
+pillow
+scikit-learn
+matplotlib

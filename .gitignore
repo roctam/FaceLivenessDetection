@@ -1,0 +1,11 @@
+.venv/
+dataset/
+__pycache__/
+config.py
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.pth
+*.pt
